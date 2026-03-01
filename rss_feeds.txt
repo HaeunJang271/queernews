@@ -1,0 +1,7 @@
+# RSS 피드 목록
+# 한 줄에 하나씩 URL을 입력하세요
+# # 로 시작하는 줄은 주석으로 처리됩니다
+
+# 예시:
+# https://example.com/rss/queer-news
+# https://another-site.com/feed
